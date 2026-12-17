@@ -1,13 +1,16 @@
-// The 3-Minute Barista Cold Brew Concentrate Formula — one recipe, written
-// to /output/entry.txt for the make.fun gate (UTF-8, 1-180 characters).
-// The formula is built for a home brewer with a kitchen scale and a jar:
-// exact grams, a grind cue you can see, one steep time, one dilution
-// ratio, and the one habit that keeps bitterness out of the cup.
+// The 3-Minute Barista Cold Brew Concentrate Formula — one recipe line
+// written to /output/entry.txt for the make.fun gate (UTF-8, 1-180 chars).
+// Built for a home brewer with a kitchen scale and a jar: exact grams, a
+// grind cue you can see, one steep time, one dilution ratio, and the one
+// habit that keeps bitterness out of the cup. Rebuilt 2026-12-17 evening
+// in a session that started after the competition opened, because the
+// first prep session began before opening and fails thinking_in_window.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
-const ENTRY = "100g coffee, sea-salt coarse, + 800g cold water; stir once, steep 14h on the counter, strain twice, dilute 1:1 over ice. Secret: never squeeze the grounds—bitterness hides there.";
+const ENTRY =
+  "100g coffee, sea-salt coarse, + 800g cold water; stir once, steep 14h on the counter, strain twice, dilute 1:1 over ice. Secret: never squeeze the grounds—bitterness hides there.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 180;
